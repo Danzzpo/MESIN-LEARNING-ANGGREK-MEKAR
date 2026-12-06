@@ -1,0 +1,39 @@
+kode_provinsi,nama_provinsi,pulau_region,lat,lon,titik_sentra
+11,ACEH,Sumatera,5.18,97.14,Aceh Utara / Pidie
+12,SUMATERA UTARA,Sumatera,3.55,98.85,Deli Serdang / Serdang Bedagai
+13,SUMATERA BARAT,Sumatera,-0.79,100.66,Solok / Tanah Datar
+14,RIAU,Sumatera,0.33,101.03,Kampar / Indragiri Hilir
+15,JAMBI,Sumatera,-2.07,101.4,Kerinci / Tanjung Jabung Timur
+16,SUMATERA SELATAN,Sumatera,-2.85,104.7,Banyuasin / OKU Timur
+17,BENGKULU,Sumatera,-4.4,102.92,Bengkulu Selatan / Lebong
+18,LAMPUNG,Sumatera,-5.05,105.35,Lampung Tengah / Lampung Timur
+19,KEP. BANGKA BELITUNG,Sumatera,-2.97,106.46,Bangka Selatan
+21,KEP. RIAU,Sumatera,1.05,104.45,Bintan / Lingga
+31,DKI JAKARTA,Jawa,-6.15,106.94,Jakarta Utara / Cakung
+32,JAWA BARAT,Jawa,-6.33,108.32,Indramayu / Karawang
+33,JAWA TENGAH,Jawa,-7.02,110.92,Grobogan / Cilacap
+34,DI YOGYAKARTA,Jawa,-7.75,110.38,Sleman / Bantul
+35,JAWA TIMUR,Jawa,-7.12,112.42,Lamongan / Ngawi
+36,BANTEN,Jawa,-6.31,106.1,Pandeglang / Lebak
+51,BALI,Bali_Nusa,-8.54,115.12,Tabanan / Gianyar
+52,NUSA TENGGARA BARAT,Bali_Nusa,-8.7,116.28,Lombok Tengah / Lombok Timur
+53,NUSA TENGGARA TIMUR,Bali_Nusa,-8.58,120.47,Manggarai / Kupang
+61,KALIMANTAN BARAT,Kalimantan,1.36,109.3,Sambas / Kubu Raya
+62,KALIMANTAN TENGAH,Kalimantan,-2.95,114.37,Kapuas / Pulang Pisau
+63,KALIMANTAN SELATAN,Kalimantan,-3.08,114.77,Barito Kuala / Banjar
+64,KALIMANTAN TIMUR,Kalimantan,-0.44,116.99,Kutai Kartanegara / PPU
+65,KALIMANTAN UTARA,Kalimantan,2.84,117.37,Bulungan / Nunukan
+71,SULAWESI UTARA,Sulawesi,0.72,124.25,Bolaang Mongondow / Minahasa
+72,SULAWESI TENGAH,Sulawesi,-0.82,120.17,Parigi Moutong / Banggai
+73,SULAWESI SELATAN,Sulawesi,-4.54,120.33,Bone / Pinrang / Wajo
+74,SULAWESI TENGGARA,Sulawesi,-3.86,122.05,Konawe / Konawe Selatan
+75,GORONTALO,Sulawesi,0.65,122.98,Gorontalo / Pohuwato
+76,SULAWESI BARAT,Sulawesi,-3.43,119.34,Polewali Mandar
+81,MALUKU,Maluku_Papua,-3.37,127.08,Buru / Maluku Tengah
+82,MALUKU UTARA,Maluku_Papua,1.65,127.99,Halmahera Utara / Timur
+91,PAPUA,Maluku_Papua,-2.59,140.52,Jayapura / Keerom
+92,PAPUA BARAT,Maluku_Papua,-0.86,134.06,Manokwari
+93,PAPUA SELATAN,Maluku_Papua,-8.49,140.4,Merauke
+94,PAPUA TENGAH,Maluku_Papua,-3.36,135.5,Nabire
+95,PAPUA PEGUNUNGAN,Maluku_Papua,-4.09,138.95,Jayawijaya
+96,PAPUA BARAT DAYA,Maluku_Papua,-1.03,131.33,Sorong
