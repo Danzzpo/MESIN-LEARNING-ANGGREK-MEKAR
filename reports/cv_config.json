@@ -1,0 +1,89 @@
+{
+  "phase": "Fase 4-5 (Expanding Window CV 2019-2023)",
+  "random_seed": 42,
+  "dataset": "data\\processed\\dataset_padi_iklim_2019_2024.csv",
+  "locked_test_year": 2024,
+  "class_order": [
+    "Rendah",
+    "Sedang",
+    "Tinggi"
+  ],
+  "cv_folds": [
+    {
+      "fold": 1,
+      "train_years": [
+        2019,
+        2020
+      ],
+      "val_year": 2021
+    },
+    {
+      "fold": 2,
+      "train_years": [
+        2019,
+        2020,
+        2021
+      ],
+      "val_year": 2022
+    },
+    {
+      "fold": 3,
+      "train_years": [
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "val_year": 2023
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "A_Iklim_Saja",
+      "num_cols": [
+        "curah_hujan_total_mm",
+        "curah_hujan_std_bulanan",
+        "jumlah_bulan_kering",
+        "suhu_rata2_c",
+        "suhu_maks_rata2_c",
+        "kelembapan_rata2_pct",
+        "radiasi_matahari_mj"
+      ],
+      "cat_cols": [],
+      "drop_na_lag_in_train": false
+    },
+    {
+      "name": "B_Iklim_Region",
+      "num_cols": [
+        "curah_hujan_total_mm",
+        "curah_hujan_std_bulanan",
+        "jumlah_bulan_kering",
+        "suhu_rata2_c",
+        "suhu_maks_rata2_c",
+        "kelembapan_rata2_pct",
+        "radiasi_matahari_mj"
+      ],
+      "cat_cols": [
+        "pulau_region"
+      ],
+      "drop_na_lag_in_train": false
+    },
+    {
+      "name": "C_Iklim_Region_Lag1",
+      "num_cols": [
+        "curah_hujan_total_mm",
+        "curah_hujan_std_bulanan",
+        "jumlah_bulan_kering",
+        "suhu_rata2_c",
+        "suhu_maks_rata2_c",
+        "kelembapan_rata2_pct",
+        "radiasi_matahari_mj",
+        "lag1_produktivitas_ku_ha"
+      ],
+      "cat_cols": [
+        "pulau_region"
+      ],
+      "drop_na_lag_in_train": true
+    }
+  ]
+}
