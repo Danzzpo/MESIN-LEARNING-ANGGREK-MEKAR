@@ -1,0 +1,8 @@
+kode_provinsi,nama_provinsi,pulau_region,tahun,produktivitas_ku_ha,lag1_produktivitas_ku_ha,kelas_produktivitas,perubahan_yoy,pred_rf_utama,prob_rendah,prob_sedang,prob_tinggi,pred_lr_coldstart,pred_persistence,benar_rf_utama
+17,BENGKULU,Sumatera,2024,48.92,49.53,Sedang,-0.61,Tinggi,0.07,0.361,0.569,Sedang,Sedang,False
+19,KEP. BANGKA BELITUNG,Sumatera,2024,42.57,43.49,Sedang,-0.92,Rendah,0.504,0.338,0.158,Rendah,Sedang,False
+31,DKI JAKARTA,Jawa,2024,46.29,49.26,Sedang,-2.97,Tinggi,0.065,0.295,0.64,Tinggi,Sedang,False
+34,DI YOGYAKARTA,Jawa,2024,46.7,50.53,Sedang,-3.83,Tinggi,0.013,0.139,0.848,Tinggi,Tinggi,False
+63,KALIMANTAN SELATAN,Kalimantan,2024,41.83,40.86,Sedang,0.97,Rendah,0.67,0.263,0.067,Rendah,Sedang,False
+91,PAPUA,Maluku_Papua,2024,43.14,44.76,Sedang,-1.62,Rendah,0.574,0.341,0.085,Rendah,Sedang,False
+93,PAPUA SELATAN,Maluku_Papua,2024,46.17,40.98,Sedang,5.19,Rendah,0.517,0.315,0.169,Rendah,Sedang,False

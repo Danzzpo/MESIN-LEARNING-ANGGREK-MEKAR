@@ -1,0 +1,39 @@
+kode_provinsi,nama_provinsi,pulau_region,tahun,produktivitas_ku_ha,lag1_produktivitas_ku_ha,kelas_produktivitas,perubahan_yoy,pred_rf_utama,prob_rendah,prob_sedang,prob_tinggi,pred_lr_coldstart,pred_persistence,benar_rf_utama
+11,ACEH,Sumatera,2024,55.11,55.22,Tinggi,-0.11,Tinggi,0.093,0.225,0.681,Tinggi,Tinggi,True
+12,SUMATERA UTARA,Sumatera,2024,52.56,51.4,Tinggi,1.16,Tinggi,0.075,0.144,0.782,Tinggi,Tinggi,True
+13,SUMATERA BARAT,Sumatera,2024,45.94,49.32,Sedang,-3.38,Sedang,0.062,0.482,0.456,Sedang,Sedang,True
+14,RIAU,Sumatera,2024,39.36,39.68,Rendah,-0.32,Rendah,0.591,0.305,0.104,Rendah,Rendah,True
+15,JAMBI,Sumatera,2024,45.6,45.06,Sedang,0.54,Sedang,0.122,0.787,0.091,Sedang,Sedang,True
+16,SUMATERA SELATAN,Sumatera,2024,55.83,56.19,Tinggi,-0.36,Tinggi,0.091,0.248,0.661,Tinggi,Tinggi,True
+17,BENGKULU,Sumatera,2024,48.92,49.53,Sedang,-0.61,Tinggi,0.07,0.361,0.569,Sedang,Sedang,False
+18,LAMPUNG,Sumatera,2024,52.5,52.03,Tinggi,0.47,Tinggi,0.076,0.169,0.755,Tinggi,Tinggi,True
+19,KEP. BANGKA BELITUNG,Sumatera,2024,42.57,43.49,Sedang,-0.92,Rendah,0.504,0.338,0.158,Rendah,Sedang,False
+21,KEP. RIAU,Sumatera,2024,26.92,28.11,Rendah,-1.19,Rendah,0.687,0.238,0.075,Rendah,Rendah,True
+31,DKI JAKARTA,Jawa,2024,46.29,49.26,Sedang,-2.97,Tinggi,0.065,0.295,0.64,Tinggi,Sedang,False
+32,JAWA BARAT,Jawa,2024,58.47,57.71,Tinggi,0.76,Tinggi,0.024,0.124,0.852,Tinggi,Tinggi,True
+33,JAWA TENGAH,Jawa,2024,57.19,55.3,Tinggi,1.89,Tinggi,0.029,0.104,0.867,Tinggi,Tinggi,True
+34,DI YOGYAKARTA,Jawa,2024,46.7,50.53,Sedang,-3.83,Tinggi,0.013,0.139,0.848,Tinggi,Tinggi,False
+35,JAWA TIMUR,Jawa,2024,57.33,57.19,Tinggi,0.14,Tinggi,0.024,0.165,0.812,Tinggi,Tinggi,True
+36,BANTEN,Jawa,2024,51.84,54.19,Tinggi,-2.35,Tinggi,0.042,0.168,0.79,Tinggi,Tinggi,True
+51,BALI,Bali_Nusa,2024,61.22,62.07,Tinggi,-0.85,Tinggi,0.015,0.115,0.87,Tinggi,Tinggi,True
+52,NUSA TENGGARA BARAT,Bali_Nusa,2024,51.59,53.51,Tinggi,-1.92,Tinggi,0.045,0.23,0.724,Tinggi,Tinggi,True
+53,NUSA TENGGARA TIMUR,Bali_Nusa,2024,41.95,41.52,Sedang,0.43,Sedang,0.29,0.524,0.185,Tinggi,Sedang,True
+61,KALIMANTAN BARAT,Kalimantan,2024,30.94,31.25,Rendah,-0.31,Rendah,0.962,0.032,0.006,Rendah,Rendah,True
+62,KALIMANTAN TENGAH,Kalimantan,2024,32.98,32.56,Rendah,0.42,Rendah,0.781,0.166,0.053,Rendah,Rendah,True
+63,KALIMANTAN SELATAN,Kalimantan,2024,41.83,40.86,Sedang,0.97,Rendah,0.67,0.263,0.067,Rendah,Sedang,False
+64,KALIMANTAN TIMUR,Kalimantan,2024,39.6,39.76,Rendah,-0.16,Rendah,0.848,0.136,0.016,Rendah,Rendah,True
+65,KALIMANTAN UTARA,Kalimantan,2024,36.32,36.31,Rendah,0.01,Rendah,0.909,0.078,0.014,Rendah,Rendah,True
+71,SULAWESI UTARA,Sulawesi,2024,46.2,43.65,Sedang,2.55,Sedang,0.347,0.51,0.143,Tinggi,Sedang,True
+72,SULAWESI TENGAH,Sulawesi,2024,44.14,46.22,Sedang,-2.08,Sedang,0.106,0.842,0.051,Sedang,Sedang,True
+73,SULAWESI SELATAN,Sulawesi,2024,50.65,50.39,Tinggi,0.26,Tinggi,0.059,0.351,0.59,Tinggi,Tinggi,True
+74,SULAWESI TENGGARA,Sulawesi,2024,42.76,42.08,Sedang,0.68,Sedang,0.393,0.515,0.092,Sedang,Sedang,True
+75,GORONTALO,Sulawesi,2024,50.02,50.68,Tinggi,-0.66,Tinggi,0.083,0.273,0.644,Sedang,Tinggi,True
+76,SULAWESI BARAT,Sulawesi,2024,50.47,49.73,Tinggi,0.74,Tinggi,0.083,0.271,0.647,Sedang,Sedang,True
+81,MALUKU,Maluku_Papua,2024,38.05,35.32,Rendah,2.73,Rendah,0.576,0.295,0.129,Rendah,Rendah,True
+82,MALUKU UTARA,Maluku_Papua,2024,33.34,34.59,Rendah,-1.25,Rendah,0.567,0.358,0.075,Rendah,Rendah,True
+91,PAPUA,Maluku_Papua,2024,43.14,44.76,Sedang,-1.62,Rendah,0.574,0.341,0.085,Rendah,Sedang,False
+92,PAPUA BARAT,Maluku_Papua,2024,40.48,45.08,Sedang,-4.6,Sedang,0.152,0.811,0.037,Sedang,Sedang,True
+93,PAPUA SELATAN,Maluku_Papua,2024,46.17,40.98,Sedang,5.19,Rendah,0.517,0.315,0.169,Rendah,Sedang,False
+94,PAPUA TENGAH,Maluku_Papua,2024,42.28,44.28,Sedang,-2.0,Sedang,0.227,0.73,0.043,Rendah,Sedang,True
+95,PAPUA PEGUNUNGAN,Maluku_Papua,2024,43.87,43.59,Sedang,0.28,Sedang,0.202,0.719,0.079,Sedang,Sedang,True
+96,PAPUA BARAT DAYA,Maluku_Papua,2024,27.17,41.34,Rendah,-14.17,Rendah,0.61,0.286,0.104,Rendah,Sedang,True

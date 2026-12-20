@@ -1,0 +1,81 @@
+{
+  "created_utc": "2026-12-13T15:10:25.918793+00:00",
+  "sklearn_version": "1.9.1",
+  "random_seed": 42,
+  "dataset": "data\\processed\\dataset_padi_iklim_2019_2024.csv",
+  "train_years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "test_year": 2024,
+  "class_order": [
+    "Rendah",
+    "Sedang",
+    "Tinggi"
+  ],
+  "class_thresholds_ku_ha": {
+    "Rendah": "< 40.0",
+    "Sedang": "40.0 - 50.0",
+    "Tinggi": "> 50.0"
+  },
+  "models": {
+    "primary": {
+      "name": "RandomForestClassifier",
+      "scenario": "C_Iklim_Region_Lag1",
+      "features": [
+        "curah_hujan_total_mm",
+        "curah_hujan_std_bulanan",
+        "jumlah_bulan_kering",
+        "suhu_rata2_c",
+        "suhu_maks_rata2_c",
+        "kelembapan_rata2_pct",
+        "radiasi_matahari_mj",
+        "lag1_produktivitas_ku_ha",
+        "pulau_region"
+      ],
+      "artifact_path": "artifacts\\rf_padi_iklim_lag1_v1.joblib",
+      "test_2024_metrics": {
+        "skenario": "C_Iklim_Region_Lag1",
+        "model": "RandomForest (Utama)",
+        "n_train": 135,
+        "macro_f1": 0.8115778474399163,
+        "weighted_f1": 0.8036528625639333,
+        "recall_rendah": 1.0,
+        "recall_sedang": 0.5625,
+        "recall_tinggi": 1.0,
+        "accuracy": 0.8157894736842105,
+        "log_loss": 0.5222046401160704
+      }
+    },
+    "cold_start": {
+      "name": "LogisticRegression",
+      "scenario": "B_Iklim_Region",
+      "features": [
+        "curah_hujan_total_mm",
+        "curah_hujan_std_bulanan",
+        "jumlah_bulan_kering",
+        "suhu_rata2_c",
+        "suhu_maks_rata2_c",
+        "kelembapan_rata2_pct",
+        "radiasi_matahari_mj",
+        "pulau_region"
+      ],
+      "artifact_path": "artifacts\\lr_padi_iklim_region_v1.joblib",
+      "test_2024_metrics": {
+        "skenario": "B_Iklim_Region",
+        "model": "LogisticRegression (Cold-Start)",
+        "n_train": 174,
+        "macro_f1": 0.7094409937888199,
+        "weighted_f1": 0.6899411572409284,
+        "recall_rendah": 1.0,
+        "recall_sedang": 0.4375,
+        "recall_tinggi": 0.8461538461538461,
+        "accuracy": 0.7105263157894737,
+        "log_loss": 0.7087943262305675
+      }
+    }
+  }
+}
